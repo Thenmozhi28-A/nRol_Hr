@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+*{
+  box-sizing: border-box !important;
+  font-family: "DM Sans", sans-serif !important;
+}
+
+body{
+    height: 100% !important;
+    background-color: #FFFFFF !important;
+    overflow: auto !important;
+}
+
+.hide-scrollbar {
+  scrollbar-width: none;      
+  -ms-overflow-style: none;  
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;          
+}
+
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus {
+  -webkit-box-shadow: 0 0 0 1000px white inset !important;
+  box-shadow: 0 0 0 1000px white inset !important;
+  -webkit-text-fill-color: #000 !important;
+}
